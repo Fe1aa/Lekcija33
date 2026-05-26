@@ -4,6 +4,7 @@ function validation() {
   var age = document.getElementById("age").value;
   var valid_age_regex = /^[0-9]+$/;
   var city = document.getElementById("city").value;
+  var phone = document.getElementById("phone").value;
   var valid_phone_regex = /^[0-9]+$/;
 
   if(!(name.match(valid_name_regex)) || !(age.match(valid_age_regex)) || (city == "") || !(phone.match(valid_phone_regex || phone[0] != "+"))) {
