@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 33</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+  <form onsubmit="return validation();" method="POST">
+    <div class="name-container">
+      <label for="name" id="name-label">Name:</label>
+      <input type="text" name="name" id="name">
+      <span id="name-error">Please enter a valid name</span>
+    </div>
+    <br>
+    <div class="age-container">
+      <label for="age" id="age-label">Age:</label>
+      <input type="text" name="age" id="age">
+      <span id="age-error">Please enter a valid age</span>
+    </div>
+    <br>
+    <div class="city-container">
+      <label for="city" id="city-label">City:</label>
+      <select name="city" id="city">
+        <option value="" selected></option>
+        <option value="Option1">Option 1</option>
+        <option value="Option2">Option 2</option>
+        <option value="Option3">Option 3</option>
+        <option value="Option4">Option 4</option>
+      </select>
+      <span id="city-error">Please select a city</span>
+    </div>
+    <br>
+    <div class="phone-container">
+      <label for="phone" id="phone-label">Phone number:</label>
+      <input type="text" name="phone" id="phone">
+      <span id="phone-error">Please enter a valid phone</span>
+    </div>
+    <br>
+    <button type="submit" name="submit">Send</button>
+  </form>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
